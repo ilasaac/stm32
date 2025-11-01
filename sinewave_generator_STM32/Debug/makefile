@@ -60,8 +60,8 @@ all: main-build
 main-build: sinewave_generator_stm32.elf secondary-outputs
 
 # Tool invocations
-sinewave_generator_stm32.elf sinewave_generator_stm32.map: $(OBJS) $(USER_OBJS) C:\Users\axial\OneDrive\Escritorio\Mercado\ Libre\AGV\sinewave_generator_STM32\STM32H753ZITX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "sinewave_generator_stm32.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m7 -T"C:\Users\axial\OneDrive\Escritorio\Mercado Libre\AGV\sinewave_generator_STM32\STM32H753ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="sinewave_generator_stm32.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+sinewave_generator_stm32.elf sinewave_generator_stm32.map: $(OBJS) $(USER_OBJS) C:\Users\axial\OneDrive\Escritorio\Mercado\ Libre\AGV\ info\STM32\sinewave_generator_STM32\STM32H753ZITX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "sinewave_generator_stm32.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m7 -T"C:\Users\axial\OneDrive\Escritorio\Mercado Libre\AGV info\STM32\sinewave_generator_STM32\STM32H753ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="sinewave_generator_stm32.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
